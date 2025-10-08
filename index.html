@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crystal Water Filters</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    
+  </head>
+  <body>
+    <!-- Header/Navbar -->
+    <header class="navbar">
+      <div class="logo">
+        <img src="./Crystal Water Logo.jpg" alt="Crystal Logo" />
+        <h1>Crystal <span>water Filters</span></h1>
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="./about page/about.html">About</a>
+        <a href="./product page/products.html">Products</a>
+        <a href="./contact page/contact.html">Contact</a>
+      </nav>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+      </div>
+
+      <button class="menu-toggle">☰</button>
+    </header>
+    <!-- Products Section  -->
+    <section class="products-section">
+      <div class="products-header">
+        <h2>Our Product Showcase</h2>
+        <p>
+          At Crystal Water Filters, we believe everyone deserves clean,
+          refreshing water—without the complexity or high cost. Our thoughtfully
+          designed filtration systems fit effortlessly into your lifestyle,
+          whether you’re upgrading your home, workspace, or exploring the
+          outdoors. Enjoy dependable purity, simple installation, and lasting
+          value in every drop.
+        </p>
+      </div>
+
+      <div class="products-carousel">
+        <button class="slide-btn prev">❮</button>
+        <div class="product-cards" id="product-container">
+          <!-- JS will show product cards here -->
+        </div>
+
+        <button class="slide-btn next">❯</button>
+      </div>
+    </section>
+    <!-- Hero Section (Pure Water Awareness)  -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h5>How pure is the water you’re drinking every day?</h5>
+        <h1>
+          We don’t think so — and that’s why we built a better way. <br />
+          Introducing <span>Crystal Water Filters</span> <br />
+          Delivering Clean Water Through World-Class Filtration
+        </h1>
+        <p>
+          Protect your family’s health — choose premium water filtration today.”
+        </p>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="./images/hero-girl-glass.jpg.jpg"
+          alt="Smiling woman with glass of water"
+        />
+      </div>
+    </section>
+    <section class="services">
+      <div class="services-overlay"></div>
+      <div class="services-content">
+        <h4 class="section-subtitle">Our Service</h4>
+        <h2 class="section-title">
+          Join Us on a Journey to Cleaner, Safer Water.
+        </h2>
+        <p class="section-desc">
+          At Crystal Water Filters, we deliver purity you can trust. Whether for
+          your home, office, or industrial needs, our advanced filtration
+          systems combine innovative technology and reliable performance to
+          ensure safe, clean water — every time.
+        </p>
+
+        <div class="service-hours">
+          <span>Monday - Saturday</span>
+          <span>🕗 9:00 AM - 9:00 PM</span>
+          <span>Need help? Our experts are just a call away.</span>
+        </div>
+
+        <div class="service-cards">
+          <div class="service-card">
+            <h3>Home Water Filtration Systems</h3>
+            <p>
+              Whether it’s a single sink or your entire home, our advanced
+              filtration systems remove harmful contaminants — including
+              chlorine, heavy metals, and bacteria — so your family can enjoy
+              fresh, healthy water every day.
+            </p>
+          </div>
+          <div class="service-card">
+            <h3>Commercial and Industrial Water Filtration</h3>
+            <p>
+              Customized filtration systems for restaurants, offices, factories,
+              and more — designed to reduce plastic waste and ensure safe,
+              great-tasting water for your employees and customers.
+            </p>
+          </div>
+          <div class="service-card">
+            <h3>Filter Maintenance & Replacement</h3>
+            <p>
+              Regular maintenance, reliable filter replacements, and 12/6
+              technical support ensure your system runs flawlessly. Our
+              certified technicians are always ready to keep your water pure and
+              your equipment performing at its best.
+            </p>
+          </div>
+          <div class="service-card">
+            <h3>Emergency & Portable Water Solutions</h3>
+            <p>
+              Whether it’s a contamination event or a plumbing failure, our
+              emergency response team delivers and installs temporary filtration
+              systems to maintain continuous water safety and supply.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="reviews">
+      <div class="reviews-content">
+        <h2 class="section-title">Our Clients Reviews</h2>
+        <p class="section-desc">
+          Pure Satisfaction. Proven by Trust. At Galaxy Water Filters, clean
+          water is our mission—but your peace of mind is our greatest reward.
+          Thousands of families and businesses trust us to protect their health,
+          and their stories inspire us every day. Here’s why they’ll never
+          settle for ordinary water again.
+        </p>
+
+        <div class="review-box">
+          <p class="review-text" id="review-text">
+            “The portable filter saved our camping trip! No more buying plastic
+            bottles. Galaxy’s products are worth every Pound.”
+          </p>
+          <h4 id="review-author">Dee Tanna</h4>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="review-controls">
+          <button class="review-arrow" id="prev-review">❮</button>
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="review-arrow" id="next-review">❯</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Column 1 -->
+        <div class="footer-col">
+          <h3>Crystal Water Filters</h3>
+          <p class="footer-desc">
+            Transform Your Water Today – Because Health Starts with Hydration.
+          </p>
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i> Crystal Water Filters,
+            Calfornia USA, New UB3 33DF
+          </p>
+          <p>
+            <i class="fa-solid fa-envelope"></i> info@Crystalwaterfilters.co.us
+          </p>
+          <p><i class="fa-solid fa-phone"></i> +1 (571) 975-9921</p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="./about page/about.html">About Us</a></li>
+            <li><a href="./Product page/products.html">Products</a></li>
+            <li><a href="./contact page/contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-col">
+          <h4>Working Hours</h4>
+          <p><strong>Monday - Saturday:</strong></p>
+          <p><i class="fa-solid fa-clock"></i> 9:00 AM - 9:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          <i class="fa-regular fa-copyright"></i> Crystal Water Filters , All
+          rights reserved.
+        </p>
+      </div>
+
+    </footer>
+     <!-- Scroll To Top Button -->
+      <button id="scrollToTop" title="Go to top">↑</button>
+      <script src="script.js" defer></script>
+      <script src="./animatonOnSections.js" defer></script>
+     
+  </body>
+</html>
